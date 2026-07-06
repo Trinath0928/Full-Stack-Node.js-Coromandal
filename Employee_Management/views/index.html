@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+
+    <link rel="stylesheet" href="/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+    <aside class="sidebar">
+    <h2>EMS</h2>
+    <ul>
+        <li>
+            <a href="/">
+                <i class="fa-solid fa-house"></i> Home
+            </a>
+        </li>
+
+        <li>
+            <a href="/add">
+                <i class="fa-solid fa-user-plus"></i> Add Employee
+            </a>
+        </li>
+
+        <li>
+            <a href="/employees">
+                <i class="fa-solid fa-users"></i> Employees
+            </a>
+        </li>
+
+        <li>
+            <a href="/system">
+                <i class="fa-solid fa-desktop"></i> System
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+    <main class="content">
+
+        <header>
+
+            <h1>Employee Management System</h1>
+
+            <p>Manage employees using Node.js</p>
+
+        </header>
+
+        <!-- Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h2>Employees</h2>
+
+                <p id="employeeCount">0</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-building"></i>
+
+                <h2>Departments</h2>
+
+                <p>5</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-server"></i>
+
+                <h2>System</h2>
+
+                <p>Online</p>
+
+            </div>
+
+        </section>
+
+        <!-- Welcome -->
+
+        <section class="welcome">
+
+            <h2>Welcome 👋</h2>
+
+            <p>
+                This Employee Management System lets you add employees,
+                view employee records and check system information.
+            </p>
+
+            <button id="addBtn">
+                Add Employee
+            </button>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="/script.js"></script>
+
+</body>
+</html>

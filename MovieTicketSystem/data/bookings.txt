@@ -1,0 +1,18 @@
+
+Booking ID : 87789e55-3865-4914-b823-d11c223d07c3
+Name : Hemanth
+Movie : Pushpa
+Tickets : 2
+-------------------------
+Booking ID : b8d8e35d-0f6e-4e8d-9966-7a942e2ac86e
+Name       : Hem
+Movie      : Hi Nanna
+Tickets    : 5
+Time       : 2026-07-03T10:29:55.196Z
+----------------------------------------
+Booking ID : fe5300d9-41c1-4efb-bc38-7c884dc0df11
+Name       : Hem
+Movie      : Salaar
+Tickets    : 5
+Time       : 2026-07-03T10:35:55.179Z
+----------------------------------------

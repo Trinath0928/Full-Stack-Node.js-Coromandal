@@ -1,0 +1,158 @@
+:root {
+  --bg: #08111f;
+  --surface: rgba(15, 28, 55, 0.92);
+  --surface-strong: rgba(8, 17, 31, 0.96);
+  --text: #f4f7fd;
+  --accent: #ff6058;
+  --accent-soft: rgba(255, 96, 88, 0.18);
+  --muted: #9bb0d0;
+  --border: rgba(255, 255, 255, 0.16);
+  --shadow: rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #1b3055 0%, #08111f 45%, #02040b 100%);
+  color: var(--text);
+}
+
+.container {
+  max-width: 920px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 28px;
+  background: rgba(12, 22, 42, 0.96);
+  border: 1px solid var(--border);
+  box-shadow: 0 28px 60px var(--shadow);
+  backdrop-filter: blur(16px);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 1rem;
+  letter-spacing: 0.02em;
+}
+
+h1 {
+  color: #fff;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  margin-top: 0.35rem;
+  backdrop-filter: blur(10px);
+}
+
+input[type="text"]::placeholder,
+input[type="number"]::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+button {
+  cursor: pointer;
+  padding: 0.95rem 1.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  background: rgba(255, 96, 88, 0.16);
+  color: #fff;
+  font-weight: 700;
+  margin-top: 0.75rem;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.18);
+}
+
+button:hover {
+  background: rgba(255, 96, 88, 0.32);
+  transform: translateY(-1px);
+}
+
+button:focus {
+  outline: 2px solid rgba(255, 255, 255, 0.55);
+  outline-offset: 3px;
+}
+
+.result {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+}
+
+.quick-links a,
+a {
+  color: var(--accent);
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+pre {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1rem;
+  border-radius: 16px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  color: var(--text);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.booking-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.15rem;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+.booking-card.empty {
+  text-align: center;
+  color: var(--muted);
+}
+
+.booking-card pre {
+  margin: 0;
+}
+
+.section {
+  margin-top: 1.75rem;
+}
+
+@media (max-width: 640px) {
+  .container {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+}

@@ -1,0 +1,6 @@
+Name: Hem
+Course: AI&ML
+
+Name: hem
+Course: cse
+
